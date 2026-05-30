@@ -32,10 +32,10 @@ Here's take a quick look:
 ## LIVE DEMO 🌐
 
 Here's take a quick test yourself:
-- [Click here for palindrome live-demo]()
+- [Click here for palindrome live-demo](https://amnaakhtar1213.github.io/palindrome-checker/)
 
 -----------------------------
 
 ## Clone the Repository 
 ```bash
-git clone 
+git clone https://github.com/Amnaakhtar1213/palindrome-checker.git
